@@ -1,0 +1,64 @@
+{
+  "data": [
+    {
+      "rank": 1,
+      "name": "Google Pay",
+      "count": 234567000,
+      "amount": 1123456789000
+    },
+    {
+      "rank": 2,
+      "name": "PhonePe",
+      "count": 198765000,
+      "amount": 987654321000
+    },
+    {
+      "rank": 3,
+      "name": "Paytm",
+      "count": 156789000,
+      "amount": 756789012000
+    },
+    {
+      "rank": 4,
+      "name": "BHIM",
+      "count": 89012000,
+      "amount": 423456789000
+    },
+    {
+      "rank": 5,
+      "name": "WhatsApp Pay",
+      "count": 76543000,
+      "amount": 345678901000
+    },
+    {
+      "rank": 6,
+      "name": "Amazon Pay",
+      "count": 65432000,
+      "amount": 312345678000
+    },
+    {
+      "rank": 7,
+      "name": "MobiKwik",
+      "count": 54321000,
+      "amount": 267890123000
+    },
+    {
+      "rank": 8,
+      "name": "Airtel Payments",
+      "count": 43210000,
+      "amount": 201234567000
+    },
+    {
+      "rank": 9,
+      "name": "FreeCharge",
+      "count": 32109000,
+      "amount": 156789012000
+    },
+    {
+      "rank": 10,
+      "name": "iMobile Pay",
+      "count": 21098000,
+      "amount": 123456789000
+    }
+  ]
+}

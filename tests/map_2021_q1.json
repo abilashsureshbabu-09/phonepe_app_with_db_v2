@@ -1,0 +1,146 @@
+{
+  "data": {
+    "hoverData": {
+      "Andhra Pradesh": {
+        "name": "Andhra Pradesh",
+        "count": 45678000,
+        "amount": 234567890000
+      },
+      "Arunachal Pradesh": {
+        "name": "Arunachal Pradesh",
+        "count": 1234000,
+        "amount": 5678901000
+      },
+      "Assam": {
+        "name": "Assam",
+        "count": 12345000,
+        "amount": 45678901000
+      },
+      "Bihar": {
+        "name": "Bihar",
+        "count": 23456000,
+        "amount": 89012345000
+      },
+      "Chhattisgarh": {
+        "name": "Chhattisgarh",
+        "count": 8901000,
+        "amount": 34567890000
+      },
+      "Goa": {
+        "name": "Goa",
+        "count": 5678000,
+        "amount": 23456789000
+      },
+      "Gujarat": {
+        "name": "Gujarat",
+        "count": 67890000,
+        "amount": 345678901000
+      },
+      "Haryana": {
+        "name": "Haryana",
+        "count": 34567000,
+        "amount": 167890123000
+      },
+      "Himachal Pradesh": {
+        "name": "Himachal Pradesh",
+        "count": 3456000,
+        "amount": 12345678000
+      },
+      "Jharkhand": {
+        "name": "Jharkhand",
+        "count": 7890000,
+        "amount": 34567890000
+      },
+      "Karnataka": {
+        "name": "Karnataka",
+        "count": 56789000,
+        "amount": 278901234000
+      },
+      "Kerala": {
+        "name": "Kerala",
+        "count": 34567000,
+        "amount": 156789012000
+      },
+      "Madhya Pradesh": {
+        "name": "Madhya Pradesh",
+        "count": 23456000,
+        "amount": 89012345000
+      },
+      "Maharashtra": {
+        "name": "Maharashtra",
+        "count": 123456000,
+        "amount": 567890123000
+      },
+      "Manipur": {
+        "name": "Manipur",
+        "count": 890000,
+        "amount": 3456789000
+      },
+      "Meghalaya": {
+        "name": "Meghalaya",
+        "count": 1234000,
+        "amount": 5678901000
+      },
+      "Mizoram": {
+        "name": "Mizoram",
+        "count": 567000,
+        "amount": 2345678000
+      },
+      "Nagaland": {
+        "name": "Nagaland",
+        "count": 678000,
+        "amount": 2789012000
+      },
+      "Odisha": {
+        "name": "Odisha",
+        "count": 15678000,
+        "amount": 56789012000
+      },
+      "Punjab": {
+        "name": "Punjab",
+        "count": 23456000,
+        "amount": 89012345000
+      },
+      "Rajasthan": {
+        "name": "Rajasthan",
+        "count": 34567000,
+        "amount": 134567890000
+      },
+      "Sikkim": {
+        "name": "Sikkim",
+        "count": 456000,
+        "amount": 1234567000
+      },
+      "Tamil Nadu": {
+        "name": "Tamil Nadu",
+        "count": 78901000,
+        "amount": 345678901000
+      },
+      "Telangana": {
+        "name": "Telangana",
+        "count": 45678000,
+        "amount": 201234567000
+      },
+      "Tripura": {
+        "name": "Tripura",
+        "count": 1234000,
+        "amount": 5678901000
+      },
+      "Uttar Pradesh": {
+        "name": "Uttar Pradesh",
+        "count": 89012000,
+        "amount": 367890123000
+      },
+      "Uttarakhand": {
+        "name": "Uttarakhand",
+        "count": 6789000,
+        "amount": 23456789000
+      },
+      "West Bengal": {
+        "name": "West Bengal",
+        "count": 34567000,
+        "amount": 123456789000
+      }
+    }
+  }
+}

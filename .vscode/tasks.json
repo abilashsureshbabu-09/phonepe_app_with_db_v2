@@ -1,0 +1,11 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Start PhonePe App",
+			"type": "shell",
+			"command": "cd /Users/abilashsureshbabu/Downloads/phonepe_app_with_db_v2 && /Users/abilashsureshbabu/Downloads/phonepe_app_with_db_v2/.venv/bin/python -m streamlit run streamlit_app/app.py",
+			"isBackground": true
+		}
+	]
+}

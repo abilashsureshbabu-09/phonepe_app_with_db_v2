@@ -1,0 +1,111 @@
+{
+  "data": {
+    "transactionData": [
+      {
+        "name": "Peer-to-Peer Payments",
+        "paymentInstruments": [
+          {
+            "type": "CREDIT_CARD",
+            "count": 2845000,
+            "amount": 8765432100
+          },
+          {
+            "type": "DEBIT_CARD",
+            "count": 5234000,
+            "amount": 12456789000
+          },
+          {
+            "type": "UPI",
+            "count": 18934000,
+            "amount": 45678901000
+          },
+          {
+            "type": "NET_BANKING",
+            "count": 1234000,
+            "amount": 9876543000
+          }
+        ]
+      },
+      {
+        "name": "Merchant Payments",
+        "paymentInstruments": [
+          {
+            "type": "CREDIT_CARD",
+            "count": 4567000,
+            "amount": 23456789000
+          },
+          {
+            "type": "DEBIT_CARD",
+            "count": 7234000,
+            "amount": 34567890000
+          },
+          {
+            "type": "UPI",
+            "count": 12456000,
+            "amount": 56789012000
+          },
+          {
+            "type": "WALLET",
+            "count": 2341000,
+            "amount": 12345678000
+          }
+        ]
+      },
+      {
+        "name": "Financial Services",
+        "paymentInstruments": [
+          {
+            "type": "NET_BANKING",
+            "count": 890000,
+            "amount": 45678901000
+          },
+          {
+            "type": "CREDIT_CARD",
+            "count": 345000,
+            "amount": 23456789000
+          }
+        ]
+      },
+      {
+        "name": "Recharge",
+        "paymentInstruments": [
+          {
+            "type": "CREDIT_CARD",
+            "count": 3456000,
+            "amount": 5678901000
+          },
+          {
+            "type": "DEBIT_CARD",
+            "count": 5678000,
+            "amount": 8901234000
+          },
+          {
+            "type": "UPI",
+            "count": 8234000,
+            "amount": 12345678000
+          }
+        ]
+      },
+      {
+        "name": "Bill Payments",
+        "paymentInstruments": [
+          {
+            "type": "CREDIT_CARD",
+            "count": 1234000,
+            "amount": 3456789000
+          },
+          {
+            "type": "DEBIT_CARD",
+            "count": 2345000,
+            "amount": 4567890000
+          },
+          {
+            "type": "UPI",
+            "count": 3456000,
+            "amount": 5678901000
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "data": {
+    "transactionData": [
+      {
+        "name": "Peer-to-Peer Payments",
+        "paymentInstruments": [
+          {
+            "type": "CREDIT_CARD",
+            "count": 1234000,
+            "amount": 3456789000
+          },
+          {
+            "type": "DEBIT_CARD",
+            "count": 2345000,
+            "amount": 5678901000
+          },
+          {
+            "type": "UPI",
+            "count": 5678000,
+            "amount": 12345678000
+          },
+          {
+            "type": "NET_BANKING",
+            "count": 456000,
+            "amount": 3456789000
+          }
+        ]
+      },
+      {
+        "name": "Merchant Payments",
+        "paymentInstruments": [
+          {
+            "type": "CREDIT_CARD",
+            "count": 2345000,
+            "amount": 8901234000
+          },
+          {
+            "type": "DEBIT_CARD",
+            "count": 3456000,
+            "amount": 12345678000
+          },
+          {
+            "type": "UPI",
+            "count": 4567000,
+            "amount": 18901234000
+          },
+          {
+            "type": "WALLET",
+            "count": 890000,
+            "amount": 5678901000
+          }
+        ]
+      },
+      {
+        "name": "Recharge",
+        "paymentInstruments": [
+          {
+            "type": "CREDIT_CARD",
+            "count": 1567000,
+            "amount": 2345678000
+          },
+          {
+            "type": "DEBIT_CARD",
+            "count": 2678000,
+            "amount": 3456789000
+          },
+          {
+            "type": "UPI",
+            "count": 3456000,
+            "amount": 5678901000
+          }
+        ]
+      }
+    ]
+  }
+}
